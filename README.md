@@ -1,1 +1,0 @@
-# Praktikum_BDL_Siakad
